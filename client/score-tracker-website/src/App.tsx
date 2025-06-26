@@ -2,10 +2,6 @@ import { useState } from "react";
 import "./App.css";
 import Button from "@mui/material/Button";
 
-interface FormDataShape {
-  game: string;
-  players: string[];
-}
 
 function App() {
   const [active, setActive] = useState<boolean>(false);
@@ -28,7 +24,6 @@ function App() {
     setPlayers(newPlayers);
   }
 
-  function handleAddPlayerInput() {}
 
   return (
     <>
