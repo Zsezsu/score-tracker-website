@@ -14,6 +14,10 @@ app.get("/", (req: Request, res: Response) => {
   res.send("Hello from TypeScript Express!");
 });
 
+app.get("/api/health", (_req, res) => {
+  res.json({ ok: true });
+});
+
 app.get("/api/games", async (req: Request, res: Response, next: NextFunction) => {
   try {
     const games = await GameModel.find({});
