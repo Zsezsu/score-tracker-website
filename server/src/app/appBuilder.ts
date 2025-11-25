@@ -1,3 +1,5 @@
+import { errorHandler } from "../middleware/errorHandler";
+import { notFound } from "../middleware/notFound";
 import express, { Application } from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
@@ -23,6 +25,9 @@ export function createApp(): Application {
   });
 
   registerRoutes(app);
+
+  app.use(notFound);
+  app.use(errorHandler);
 
   return app;
 }
