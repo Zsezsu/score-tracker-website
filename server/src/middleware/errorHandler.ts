@@ -1,5 +1,6 @@
 import { Request, Response, NextFunction } from "express";
 import { AppError } from "../utils/errors";
+import { logger } from "../utils/logger";
 
 export function errorHandler(
   err: unknown,
@@ -8,7 +9,7 @@ export function errorHandler(
   _next: NextFunction
 ) {
   if (process.env.NODE_ENV !== "test") {
-    console.error("Error handler caught:", err);
+    logger.error(err);
   }
 
   let statusCode = 500;
