@@ -6,11 +6,12 @@
     "server"
   ],
   "scripts": {
-  "dev": "concurrently -n CLIENT,SERVER -c magenta,green \"npm run dev:client\" \"npm run dev:server\"",
-  "dev:client": "npm --workspace client run dev",
-  "dev:server": "npm --workspace server run dev"
-},
+    "dev": "concurrently -n CLIENT,SERVER -c magenta,green \"npm run dev:client\" \"npm run dev:server\"",
+    "dev:client": "npm --workspace client run dev",
+    "dev:server": "npm --workspace server run dev"
+  },
   "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
     "concurrently": "^8.2.2"
   },
   "repository": {
@@ -23,5 +24,8 @@
   "bugs": {
     "url": "https://github.com/Zsezsu/score-tracker-website/issues"
   },
-  "homepage": "https://github.com/Zsezsu/score-tracker-website#readme"
+  "homepage": "https://github.com/Zsezsu/score-tracker-website#readme",
+  "dependencies": {
+    "cookie-parser": "^1.4.7"
+  }
 }
